@@ -1,3 +1,3 @@
 * API (Class)
-* * ApiCallCount (Property)
-* * ApiKey (Property)
+* ApiCallCount (Property)
+* ApiKey (Property)
