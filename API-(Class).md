@@ -1,6 +1,6 @@
 ## API (Class)
 
-The API class is a vital part of the wrapper. 
+### The API class is a vital part of the wrapper. 
 
 Within the class there are 2 main properties to be aware of.
 - ApiKey
