@@ -14,6 +14,8 @@ private async void PlayerEvents()
 	// For each key in the dictionary, print the EventText to the console
 	foreach (KeyValuePair<long, Event> key in playerEvents.events)
 		Console.WriteLine(key.Value.EventText);
+
+	// Example of my event
 	// You came <b>1st</b> in the Underdog race and have received 3 racing points! Your best lap was 02:00:47. <a href=http://www.torn.com/loader.php?sid=racing>Click here to join a new race.</a>
 }
 ```
