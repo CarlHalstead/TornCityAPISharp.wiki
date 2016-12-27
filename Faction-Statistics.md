@@ -1,3 +1,3 @@
-## FactionStatistics(Class)
+## FactionStatistics (Class)
 
 ## Example Code
