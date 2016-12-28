@@ -2,13 +2,15 @@
 
 Within the PlayerStatistics class there are 2 methods which you will be using to gather information about the player:
 - GetPlayerEvents()
-  - Dictionary of events
+  - Returns
+    - Dictionary of events
 - GetPlayerBasic()
-  - Life (Current, Maximum, Increment)
-  - ID
-  - Age
-  - Karma
-  - Job
+  - Returns a Class which includes info such as:
+    - Life (Current, Maximum, Increment)
+    - ID
+    - Age
+    - Karma
+    - Job
 ## Example Code
 ```c#
 // My PlayerStatistics variable
