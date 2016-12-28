@@ -8,6 +8,8 @@ Within the PlayerStatistics class there are 2 methods which you will be using to
   - Returns a Class which includes info such as:
     - Life (Current, Maximum, Increment)
     - ID
+    - Gender
+    - Level
     - Age
     - Karma
     - Job
