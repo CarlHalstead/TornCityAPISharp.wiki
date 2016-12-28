@@ -6,6 +6,18 @@ Within the PlayerStatistics class there are 2 methods which you will be using to
 
 ## Example Code
 ```
+// My PlayerStatistics variable
+private PlayerStatistics player;
+
+// My API variable
+API api = new API("YourAPIKey");
+
+private void Form1_Load(object sender, EventArgs e)
+{
+// Create a new instance and pass it our instance of our API class
+	player = new PlayerStatistics(ref api);
+}
+
 private async void PlayerEvents()
 {
 	// Get the players events. (Returns a dictionary of type long and event)
