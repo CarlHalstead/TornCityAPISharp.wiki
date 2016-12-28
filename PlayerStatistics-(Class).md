@@ -5,7 +5,7 @@ Within the PlayerStatistics class there are 2 methods which you will be using to
 - GetPlayerBasic()
 
 ## Example Code
-```csharp
+```c#
 // My PlayerStatistics variable
 private PlayerStatistics player;
 
