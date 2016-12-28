@@ -13,7 +13,7 @@ When you develop and application using the Torn City API you must have an API ke
 ## Example Code
 ```c#
 // Initialize a new instance of the API class and pass it the desired API key
-API api = new API("UsersAPIKeyHere");
+API api = new API("YourAPIKey");
 
 private void DisplayAPICallCount()
 {
