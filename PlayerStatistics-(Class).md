@@ -14,7 +14,7 @@ API api = new API("YourAPIKey");
 
 private void Form1_Load(object sender, EventArgs e)
 {
-// Create a new instance and pass it our instance of our API class
+	// Create a new instance and pass it our instance of our API class
 	player = new PlayerStatistics(ref api);
 }
 
