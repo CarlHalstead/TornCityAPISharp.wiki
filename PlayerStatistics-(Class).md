@@ -3,7 +3,9 @@
 Within the PlayerStatistics class there are 2 methods which you will be using to gather information about the player:
 - GetPlayerEvents()
   - Dictionary of events
+
 - GetPlayerBasic()
+  - Life (Current, Maximum, Increment)
 
 ## Example Code
 ```c#
