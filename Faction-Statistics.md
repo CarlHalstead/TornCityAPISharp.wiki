@@ -2,6 +2,13 @@
 
 Within the PlayerStatistics class there is a method where you will be able to gather information about your faction:
 - GetFactionBasic()
+  - Returns
+    - Dictionary of members
+    - Leader
+    - Rank
+    - Best Chain
+    - Respect
+    - Specials
 
 ## Example Code
 ```c#
