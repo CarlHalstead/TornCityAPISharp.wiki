@@ -1,5 +1,10 @@
 # **Wiki**
 
+### Installing
+- Dependencies
+  - JSON.Net
+- Referencing the Wrapper
+
 ### API
 - [API (Class)] (https://github.com/GamingAnonymous/TornCityAPISharp/wiki/API-(Class))
 
