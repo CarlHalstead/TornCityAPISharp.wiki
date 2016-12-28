@@ -4,7 +4,9 @@
 
 Within the class there are 2 main properties to be aware of.
 - ApiKey
+  - Get/Set
 - ApiCallCount
+  - Get/Set
 
 When you develop and application using the Torn City API you must have an API key, we expect developers to ask their players for this information so that we can keep track of it during use.
 
