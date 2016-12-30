@@ -27,7 +27,7 @@ namespace TornCityAPITestPlayground
 	{
 		// We create a new wrapper instance and pass it our API key along with
 		// the maximum amount of API calls per minute we are allowed
-		TornApiWrapper wrapper = new TornApiWrapper("j92aL", 60);
+		TornApiWrapper wrapper = new TornApiWrapper("YourAPIKey", 60);
 
 		public Form1()
 		{
