@@ -12,21 +12,44 @@ Within the PlayerStatistics class there is a method where you will be able to ga
 
 ## Example Code
 ```c#
-// My FactionStatistics variable
-private FactionStatistics faction;
+using System;
+using System.Windows.Forms;
 
-// My API variable
-API api = new API("YourAPIKey");
+// Every class that uses the wrapper should include the TornCityAPISharp namespace
+using TornCityAPISharp;
 
-private void Form1_Load(object sender, EventArgs e)
+// Use this namespace to access the FactionBasic class referenced below
+using TornCityAPISharp.FactionStats;
+
+namespace TornCityAPITestPlayground
 {
-	// New FactionStatistics instance with my own API instance
-	faction = new FactionStatistics(ref api);
-}
+	public partial class Form1 : Form
+	{
+		// We create a new wrapper instance and pass it our API key along with
+		// the maximum amount of API calls per minute we are allowed
+		TornApiWrapper wrapper = new TornApiWrapper("j92aL", 60);
 
-private async void FactionStats()
-{
-	var factionBasic = await faction.GetFactionBasic();
-	Console.WriteLine(factionBasic.BestChain);
+		public Form1()
+		{
+			InitializeComponent();
+		}
+
+		private void timer_UpdateStats_Tick(object sender, EventArgs e)
+		{
+			GetFactionName();
+		}
+
+		private async void GetFactionName()
+		{
+			// We use our wrapper to access the GetFromFactionApi method.
+			// We have a return class called FactionBasics and within parentheses we pass a blank string to get information
+			// about our own faction
+			var faction = await wrapper.GetFromFactionApi<FactionBasic>("");
+
+			// We then print the name of the faction to the console
+			// Prints: 'The Watchers'
+			Console.WriteLine(faction.Name);
+		}
+	}
 }
 ```
