@@ -1,8 +1,8 @@
 # Installing
 Use Nuget to install this wrapper:
-
-Install-Package TornCityAPISharp
-
+```
+    Install-Package TornCityAPISharp
+```
 
 # Calling the api
 
