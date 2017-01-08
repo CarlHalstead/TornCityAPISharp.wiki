@@ -1,7 +1,7 @@
 # **Wiki**
 ## Installing
 - Dependencies
-  - JSON.Net
+  - [JSON.Net] (https://github.com/GamingAnonymous/TornCityAPISharp/wiki/Installing-JSON.Net)
 - [Installing the API] (https://github.com/GamingAnonymous/TornCityAPISharp/wiki/Installing)
 
 ## Documentation
